@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Instrument</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+            color: #222;
+        }
+
+        .header {
+            background-color: aqua;
+            height: 60px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            box-shadow: 0 2px 8px gray;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        .content {
+            padding: 90px 60px 40px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        nav {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #006666;
+            font-weight: bold;
+            margin: 0 12px;
+        }
+
+        .tagline {
+            text-align: center;
+            font-size: 22px;
+            margin: 25px;
+        }
+
+        .hero {
+            display: block;
+            width: 80%;
+            max-width: 1000px;
+            height: 400px;
+            object-fit: cover;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px gray;
+        }
+
+        h2 {
+            color: #006666;
+            border-bottom: 2px solid aqua;
+            padding-bottom: 5px;
+            margin-top: 35px;
+        }
+
+        ul, ol {
+            font-size: 17px;
+            line-height: 2;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+            box-shadow: 0 3px 8px #ccc;
+            user-select: none;
+        }
+
+        th {
+            background-color: aqua;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        table td:focus,
+        table th:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+        .contact li {
+            line-height: 2;
+        }
+
+        button {
+            background-color: aqua;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #00cccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Music World</h1>
+    </div>
+
+    <div class="content">
+
+        <p class="intro">
+            At Music World, we offer a wide range of high-quality musical instruments for beginners, students, and professionals.
+            Whether you're learning your first song or performing on stage, we're here to help you find the perfect instrument.
+        </p>
+
+        <nav>
+            <a>Home</a> |
+            <a>Categories</a> |
+            <a>About</a> |
+            <a>Contact</a>
+        </nav>
+
+        <div class="tagline">
+            <b><i>"Discover the world of Music"</i></b>
+        </div>
+
+        <img class="hero"
+             src="https://im.whatshot.in/img/2021/Jul/vaadak-store-cropped-1627468159.jpg">
+
+        <h2>Categories</h2>
+
+        <ul>
+            <li>🎸 Guitar</li>
+            <li>🎹 Piano</li>
+            <li>🥁 Drums</li>
+            <li>🎻 Violin</li>
+            <li>🎺 Trumpet</li>
+            <li>🎷 Saxophone</li>
+            <li>🎼 Flute</li>
+            <li>🎤 Microphone</li>
+        </ul>
+
+        <h2>Instrument Features</h2>
+
+        <table border="1">
+            <tr>
+                <th>Instrument</th>
+                <th>Price</th>
+                <th>Rating</th>
+            </tr>
+
+            <tr>
+                <td>Guitar</td>
+                <td>₹8,999</td>
+                <td>5 star</td>
+            </tr>
+
+            <tr>
+                <td>Piano</td>
+                <td>₹45,000</td>
+                <td>4 star</td>
+            </tr>
+
+            <tr>
+                <td>Drumset</td>
+                <td>₹22,500</td>
+                <td>5 star</td>
+            </tr>
+
+            <tr>
+                <td>Violin</td>
+                <td>₹16,500</td>
+                <td>5 star</td>
+            </tr>
+
+            <tr>
+                <td>Trumpet</td>
+                <td>₹20,000</td>
+                <td>4 star</td>
+            </tr>
+
+            <tr>
+                <td>Saxophone</td>
+                <td>₹22,000</td>
+                <td>4 star</td>
+            </tr>
+        </table>
+
+        <h2>Popular Brands</h2>
+
+        <ol>
+            <li>Yamaha</li>
+            <li>Roland</li>
+            <li>Fender</li>
+            <li>Gibson</li>
+            <li>Casio</li>
+            <li>Pearl</li>
+        </ol>
+
+        <h2>Contact us</h2>
+
+        <ul class="contact">
+            <li>123, Music Street, Chennai, Tamilnadu, India</li>
+            <li>
+                <a href="mailto:musicworld@chennai.com">music world</a>
+            </li>
+            <li>Phone: 1234567890</li>
+        </ul>
+
+        <br>
+
+        <button>
+            <a href="review_feedback.html">Contact Details</a>
+        </button>
+
+    </div>
+
+</body>
+</html>
